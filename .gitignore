@@ -7,3 +7,5 @@
 /WinkNatural.Services/bin
 /WinkNatural.Services/obj
 /.vs
+config.bat
+node_modules
